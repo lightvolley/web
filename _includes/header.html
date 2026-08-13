@@ -24,7 +24,6 @@
       <a class="site-nav__lang" href="{{ page.lang_alt_url | default: t.lang_switch_url | relative_url }}" aria-label="{{ t.lang_switch_label }}" title="{{ t.lang_switch_label }}">
         {% if lang == "it" %}EN{% else %}IT{% endif %}
       </a>
-      <a class="btn btn--primary btn--small site-nav__cta" href="{{ nav.cta.url | relative_url }}">{{ nav.cta.label }}</a>
     </nav>
   </div>
 </header>

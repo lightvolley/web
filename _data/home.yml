@@ -84,9 +84,6 @@ it:
         text: >-
           Una modalità diversa di giocare a pallavolo, utile per coinvolgere nuovi partecipanti e
           proporre un'attività alternativa agli allenamenti tradizionali.
-        cta:
-          label: Chiedi come proporlo
-          url: /contatti/
 
   promoters_teaser:
     title: I promotori
@@ -186,9 +183,6 @@ en:
         text: >-
           A different way to play volleyball, useful for engaging new participants and offering an
           alternative to traditional training sessions.
-        cta:
-          label: Ask how to propose it
-          url: /en/contact/
 
   promoters_teaser:
     title: The promoters

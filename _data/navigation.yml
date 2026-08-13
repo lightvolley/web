@@ -18,9 +18,6 @@ it:
       url: /galleria/
     - label: Risorse
       url: /risorse/
-  cta:
-    label: Contatti
-    url: /contatti/
   footer_resources:
     - label: FAQ
       url: /faq/
@@ -54,9 +51,6 @@ en:
       url: /en/gallery/
     - label: Resources
       url: /en/resources/
-  cta:
-    label: Contact
-    url: /en/contact/
   footer_resources:
     - label: FAQ
       url: /en/faq/
