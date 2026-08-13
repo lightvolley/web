@@ -1,0 +1,31 @@
+{% assign lang = page.lang | default: site.lang %}
+{% assign c = site.data.comparison[lang] %}
+{% assign caption = "Confronto informativo tra Light Volley e pallavolo indoor" %}
+{% assign col_aspect = "Aspetto" %}
+{% assign col_indoor = "Pallavolo indoor" %}
+{% if lang == "en" %}
+  {% assign caption = "Informative comparison between Light Volley and indoor volleyball" %}
+  {% assign col_aspect = "Aspect" %}
+  {% assign col_indoor = "Indoor volleyball" %}
+{% endif %}
+<div class="comparison-table__wrap">
+  <table class="comparison-table">
+    <caption class="sr-only">{{ caption }}</caption>
+    <thead>
+      <tr>
+        <th scope="col">{{ col_aspect }}</th>
+        <th scope="col">Light Volley</th>
+        <th scope="col">{{ col_indoor }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in c.items %}
+      <tr>
+        <th scope="row">{{ row.aspect }}</th>
+        <td>{{ row.light_volley }}</td>
+        <td>{{ row.pallavolo }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

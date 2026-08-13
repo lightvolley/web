@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="page">
+  <header class="page__header">
+    <div class="wrap">
+      <h1>{{ page.title }}</h1>
+      {% if page.description %}<p class="page__lead">{{ page.description }}</p>{% endif %}
+    </div>
+  </header>
+
+  <div class="page__body wrap prose">
+    {{ content }}
+  </div>
+</article>

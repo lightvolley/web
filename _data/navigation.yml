@@ -1,0 +1,72 @@
+# Menu principale (desktop + mobile), per lingua. CTA separata gestita a parte nell'header.
+it:
+  home_url: /
+  main:
+    - label: Light Volley
+      url: /cos-e-light-volley/
+    - label: Come si gioca
+      url: /come-si-gioca/
+    - label: Regole
+      url: /regole/
+    - label: Il campo
+      url: /il-campo/
+    - label: La palla
+      url: /la-palla/
+    - label: Storia
+      url: /storia/
+    - label: Galleria
+      url: /galleria/
+    - label: Risorse
+      url: /risorse/
+  cta:
+    label: Contatti
+    url: /contatti/
+  footer_resources:
+    - label: FAQ
+      url: /faq/
+    - label: Regole complete
+      url: /regole/
+    - label: Il campo
+      url: /il-campo/
+    - label: La palla
+      url: /la-palla/
+    - label: Promotori
+      url: /promotori/
+    - label: Galleria
+      url: /galleria/
+
+en:
+  home_url: /en/
+  main:
+    - label: Light Volley
+      url: /en/what-is-light-volley/
+    - label: How to play
+      url: /en/how-to-play/
+    - label: Rules
+      url: /en/rules/
+    - label: The court
+      url: /en/the-court/
+    - label: The ball
+      url: /en/the-ball/
+    - label: History
+      url: /en/history/
+    - label: Gallery
+      url: /en/gallery/
+    - label: Resources
+      url: /en/resources/
+  cta:
+    label: Contact
+    url: /en/contact/
+  footer_resources:
+    - label: FAQ
+      url: /en/faq/
+    - label: Full rules
+      url: /en/rules/
+    - label: The court
+      url: /en/the-court/
+    - label: The ball
+      url: /en/the-ball/
+    - label: Promoters
+      url: /en/promoters/
+    - label: Gallery
+      url: /en/gallery/

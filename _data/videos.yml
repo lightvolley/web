@@ -1,0 +1,26 @@
+# Video del Light Volley, per lingua. Un link per elemento (nessun embed automatico: il sito non
+# usa cookie e non carica player di terze parti finché non è l'utente stesso a scegliere di
+# guardare il video sulla piattaforma esterna). Il thumbnail è una copia locale ottimizzata.
+it:
+  - title: Il Light Volley spiegato da Matteo Zingaro
+    description: Matteo Zingaro racconta cos'è il Light Volley.
+    url: https://www.youtube.com/watch?v=tGLyQI3VdfY
+    provider: YouTube
+    thumbnail: /assets/img/videos/thumb-zingaro-spiega.webp
+  - title: Il torneo intercircoli di Light Volley di Dalian
+    description: Uno sguardo al torneo intercircoli di Light Volley di Dalian, Cina.
+    url: https://vimeo.com/995156119
+    provider: Vimeo
+    thumbnail: /assets/img/videos/thumb-torneo-dalian.webp
+
+en:
+  - title: Light Volley explained by Matteo Zingaro
+    description: Matteo Zingaro explains what Light Volley is.
+    url: https://www.youtube.com/watch?v=tGLyQI3VdfY
+    provider: YouTube
+    thumbnail: /assets/img/videos/thumb-zingaro-spiega.webp
+  - title: The Dalian Light Volley inter-circle tournament
+    description: A look at the Light Volley inter-circle tournament in Dalian, China.
+    url: https://vimeo.com/995156119
+    provider: Vimeo
+    thumbnail: /assets/img/videos/thumb-torneo-dalian.webp

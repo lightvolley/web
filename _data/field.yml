@@ -1,0 +1,36 @@
+# Equivalente testuale (accessibilità/SEO) delle misure ufficiali del Light Volley, per lingua,
+# coerente con _data/rules.csv e con lo schema campo_da_gioco_3d.svg. I numeri sono identici nelle
+# due lingue: cambiano solo le etichette.
+it:
+  court:
+    side_m: 6
+    unit: per squadra (6 x 6 m)
+  attack_line_m: 2
+  net:
+    min_m: 1.9
+    min_label: donne
+    max_m: 2.1
+    max_label: uomini
+    mixed_m: 2
+    mixed_label: misto
+  ball:
+    diameter_cm: 25
+    weight_g: 125
+  players: 5
+
+en:
+  court:
+    side_m: 6
+    unit: per team (6 x 6 m)
+  attack_line_m: 2
+  net:
+    min_m: 1.9
+    min_label: women
+    max_m: 2.1
+    max_label: men
+    mixed_m: 2
+    mixed_label: mixed
+  ball:
+    diameter_cm: 25
+    weight_g: 125
+  players: 5

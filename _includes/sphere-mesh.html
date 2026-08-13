@@ -1,0 +1,18 @@
+<!-- Sfera "globe mesh": include.cx, include.cy, include.r, include.stroke, include.fill, include.id -->
+{% assign r66 = include.r | times: 0.66 %}
+{% assign r28 = include.r | times: 0.28 %}
+{% assign top = include.cy | minus: include.r %}
+{% assign bottom = include.cy | plus: include.r %}
+{% assign left = include.cx | minus: include.r %}
+{% assign right = include.cx | plus: include.r %}
+<clipPath id="sphere-clip-{{ include.id }}"><circle cx="{{ include.cx }}" cy="{{ include.cy }}" r="{{ include.r }}"></circle></clipPath>
+<g clip-path="url(#sphere-clip-{{ include.id }})">
+<circle cx="{{ include.cx }}" cy="{{ include.cy }}" r="{{ include.r }}" fill="{{ include.fill }}"></circle>
+<ellipse cx="{{ include.cx }}" cy="{{ include.cy }}" rx="{{ r66 }}" ry="{{ include.r }}" fill="none" stroke="{{ include.stroke }}" stroke-width="1.3" opacity="0.55"></ellipse>
+<ellipse cx="{{ include.cx }}" cy="{{ include.cy }}" rx="{{ r28 }}" ry="{{ include.r }}" fill="none" stroke="{{ include.stroke }}" stroke-width="1.3" opacity="0.55"></ellipse>
+<line x1="{{ include.cx }}" y1="{{ top }}" x2="{{ include.cx }}" y2="{{ bottom }}" stroke="{{ include.stroke }}" stroke-width="1.3" opacity="0.55"></line>
+<ellipse cx="{{ include.cx }}" cy="{{ include.cy }}" rx="{{ include.r }}" ry="{{ r66 }}" fill="none" stroke="{{ include.stroke }}" stroke-width="1.3" opacity="0.55"></ellipse>
+<ellipse cx="{{ include.cx }}" cy="{{ include.cy }}" rx="{{ include.r }}" ry="{{ r28 }}" fill="none" stroke="{{ include.stroke }}" stroke-width="1.3" opacity="0.55"></ellipse>
+<line x1="{{ left }}" y1="{{ include.cy }}" x2="{{ right }}" y2="{{ include.cy }}" stroke="{{ include.stroke }}" stroke-width="1.3" opacity="0.55"></line>
+</g>
+<circle cx="{{ include.cx }}" cy="{{ include.cy }}" r="{{ include.r }}" fill="none" stroke="{{ include.stroke }}" stroke-width="2.5"></circle>

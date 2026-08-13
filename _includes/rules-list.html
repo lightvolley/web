@@ -1,0 +1,24 @@
+{% assign lang = page.lang | default: site.lang %}
+{% assign rules = site.data.rules %}
+{% if lang == "en" %}{% assign rules = site.data.rules_en %}{% endif %}
+<div class="rules-list">
+  {% if lang == "en" %}
+  <details class="rules-list__item" open>
+    <summary>Object of the game</summary>
+    <p>As in traditional volleyball, the object of the game is to land the ball in the
+      opponents' court, with three touches per team available.</p>
+  </details>
+  {% else %}
+  <details class="rules-list__item" open>
+    <summary>Scopo del gioco</summary>
+    <p>Come nella pallavolo tradizionale, lo scopo del gioco è far cadere la palla nel campo
+      avversario, avendo a disposizione tre tocchi per squadra.</p>
+  </details>
+  {% endif %}
+  {% for rule in rules %}
+  <details class="rules-list__item">
+    <summary>{{ rule.title | capitalize }}</summary>
+    <p>{{ rule.desc }}</p>
+  </details>
+  {% endfor %}
+</div>

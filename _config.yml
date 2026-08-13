@@ -1,0 +1,83 @@
+title: Light Volley
+tagline: Una pallavolo facile da iniziare, divertente da giocare, aperta a tutti.
+description: >-
+  Light Volley è una reinterpretazione della pallavolo: campo più piccolo, rete più bassa,
+  pallone più leggero e cinque giocatori per squadra. Scopri cos'è, come si gioca e come proporlo
+  a scuola, in società sportiva o durante un evento.
+lang: it
+locale: it_IT
+
+url: "https://lightvolley.it"
+baseurl: ""
+
+# Social / organizers (used across the site via site.* - do not hardcode in templates)
+email: maurizio.napolitano@gmail.com
+twitter_username: lightvolley
+github_username: lightvolley
+facebook_id: "61575550901021"
+instagram_username: lightvolley
+youtube_username: lightvolley
+
+# Default social preview image (absolute URL resolved by jekyll-seo-tag)
+logo: /assets/img/lightvolley_white.svg
+image:
+  path: /assets/img/social-preview.png
+  width: 1200
+  height: 630
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  # Virgolette dritte (") nel testo, non tipografiche (" "): kramdown le converte di default.
+  smart_quotes: lsquo,rsquo,quot,quot
+
+permalink: /:title/
+
+collections:
+  pages:
+    output: true
+    permalink: /:path/
+
+defaults:
+  # jekyll-seo-tag legge l'immagine di anteprima solo da `page.image`, non da `site.image`:
+  # questo default applica l'immagine di anteprima a tutte le pagine che non la sovrascrivono.
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/img/social-preview.png
+        width: 1200
+        height: 630
+  # Nota: la collection si chiama "pages" per rispecchiare la cartella _pages/, ma "pages" è
+  # anche il tipo riservato di Jekyll per le pagine regolari (index.md, robots.txt, 404.html...).
+  # Per non farlo collidere con quelle, lo scope qui sotto è basato sul path e non sul type.
+  - scope:
+      path: "_pages"
+    values:
+      layout: page
+  # Le pagine inglesi vivono sotto _pages/en/ e en/ (homepage): impostano lang: en di default,
+  # così non serve ripeterlo nel front matter di ogni pagina.
+  - scope:
+      path: "_pages/en"
+    values:
+      lang: en
+      locale: en_US
+  - scope:
+      path: "en"
+    values:
+      lang: en
+      locale: en_US
+      layout: home
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
+  - node_modules/

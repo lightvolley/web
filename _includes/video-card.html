@@ -1,0 +1,14 @@
+<!-- include.video: un elemento di site.data.videos[lang] -->
+{% assign lang = page.lang | default: site.lang %}
+{% assign t = site.data.ui[lang] %}
+<a class="video-card" href="{{ include.video.url }}" target="_blank" rel="noopener">
+<span class="video-card__thumb">
+{% if include.video.thumbnail %}<img src="{{ include.video.thumbnail | relative_url }}" alt="" loading="lazy">{% endif %}
+<span class="video-card__play" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#icon-play"></use></svg></span>
+</span>
+<span class="video-card__body">
+<span class="video-card__title">{{ include.video.title }}</span>
+{% if include.video.description %}<span class="video-card__desc">{{ include.video.description }}</span>{% endif %}
+<span class="video-card__provider">{{ t.watch_on }} {{ include.video.provider }} {% include icon.html name="external" %}</span>
+</span>
+</a>

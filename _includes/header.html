@@ -1,0 +1,30 @@
+{% assign lang = page.lang | default: site.lang %}
+{% assign nav = site.data.navigation[lang] %}
+{% assign t = site.data.ui[lang] %}
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a href="{{ nav.home_url | relative_url }}" class="site-logo">
+      <img src="{{ '/assets/img/lightvolley_white.svg' | relative_url }}" alt="Light Volley" width="180" height="48">
+    </a>
+
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">{{ t.open_menu }}</span>
+      {% include icon.html name="menu" class="nav-toggle__icon-open" %}
+      {% include icon.html name="close" class="nav-toggle__icon-close" %}
+    </button>
+
+    <nav class="site-nav" id="site-nav">
+      <ul class="site-nav__list">
+        {% for item in nav.main %}
+        <li>
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        </li>
+        {% endfor %}
+      </ul>
+      <a class="site-nav__lang" href="{{ page.lang_alt_url | default: t.lang_switch_url | relative_url }}" aria-label="{{ t.lang_switch_label }}" title="{{ t.lang_switch_label }}">
+        {% if lang == "it" %}EN{% else %}IT{% endif %}
+      </a>
+      <a class="btn btn--primary btn--small site-nav__cta" href="{{ nav.cta.url | relative_url }}">{{ nav.cta.label }}</a>
+    </nav>
+  </div>
+</header>

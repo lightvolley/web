@@ -1,0 +1,61 @@
+# Stringhe di interfaccia (non editoriali) nelle due lingue del sito.
+# Uso nei template: {% assign t = site.data.ui[page.lang] %} poi {{ t.nome_stringa }}
+it:
+  footer_tagline: Una pallavolo facile da iniziare, divertente da giocare, aperta a tutti.
+  skip_to_content: Vai al contenuto
+  open_menu: Apri il menu
+  close: Chiudi
+  contact_cta: Contatti
+  open_fullscreen: Apri a schermo intero
+  fullscreen_image_label: Immagine a schermo intero
+  previous_photo: Foto precedente
+  next_photo: Foto successiva
+  enlarge: "Ingrandisci:"
+  watch_on: Guarda su
+  students: studenti
+  gallery_empty: >-
+    Stiamo raccogliendo le prime fotografie autentiche del Light Volley giocato sul campo.
+  gallery_empty_cta: contatta Matteo Zingaro
+  footer_copyright_holder: Light Volley Italia
+  footer_copyright_license: Creative Commons Attribution
+  footer_privacy: Privacy
+  footer_nav_heading: Navigazione
+  footer_resources_heading: Risorse
+  footer_contact_heading: Contatti
+  footer_contact_form: Modulo di contatto
+  404_eyebrow: Errore 404
+  404_title: Pagina non trovata
+  404_text: La pagina che cerchi non esiste più o è stata spostata.
+  404_home: Torna alla home
+  lang_switch_label: In English
+  lang_switch_url: /en/
+
+en:
+  footer_tagline: A volleyball that's easy to start, fun to play, open to everyone.
+  skip_to_content: Skip to content
+  open_menu: Open menu
+  close: Close
+  contact_cta: Contact
+  open_fullscreen: Open fullscreen
+  fullscreen_image_label: Fullscreen image
+  previous_photo: Previous photo
+  next_photo: Next photo
+  enlarge: "Enlarge:"
+  watch_on: Watch on
+  students: students
+  gallery_empty: >-
+    We're collecting the first authentic photos of Light Volley being played.
+  gallery_empty_cta: contact Matteo Zingaro
+  footer_copyright_holder: Light Volley Italia
+  footer_copyright_license: Creative Commons Attribution
+  footer_privacy: Privacy
+  footer_nav_heading: Navigation
+  footer_resources_heading: Resources
+  footer_contact_heading: Contact
+  footer_contact_form: Contact form
+  404_eyebrow: Error 404
+  404_title: Page not found
+  404_text: The page you're looking for no longer exists or has moved.
+  404_home: Back to home
+  lang_switch_label: In italiano
+  lang_switch_url: /

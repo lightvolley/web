@@ -1,0 +1,22 @@
+<!-- Liquid/Jekyll non localizza i nomi dei mesi: mappa manuale per l'italiano; l'inglese usa il formato standard. -->
+{% assign lang = page.lang | default: site.lang %}
+{% assign t = site.data.ui[lang] %}
+{% assign it_months = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," %}
+<ul class="schools-list">
+  {% assign schools = site.data.schools | sort: "date" | reverse %}
+  {% for school in schools %}
+  <li class="schools-list__item">
+    <span class="schools-list__name">{{ school.name }}</span>
+    <span class="schools-list__meta">
+      {{ school.city }} ·
+      {% if lang == "en" %}
+        {{ school.date | date: "%B %-d, %Y" }}
+      {% else %}
+        {% assign month_index = school.date | date: "%-m" | minus: 1 %}
+        {{ school.date | date: "%-d" }} {{ it_months[month_index] }} {{ school.date | date: "%Y" }}
+      {% endif %}
+      · {{ school.students }} {{ t.students }}
+    </span>
+  </li>
+  {% endfor %}
+</ul>

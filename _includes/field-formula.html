@@ -1,0 +1,19 @@
+<!-- La formula a 4 caratteristiche accanto allo schema del campo (contenuto in _data/field_features.yml) -->
+{% assign lang = page.lang | default: site.lang %}
+{% assign ff = site.data.field_features[lang] %}
+<div class="field-formula">
+  <div class="field-formula__media">
+    {% include field-figure.html expandable=true %}
+  </div>
+  <div class="field-formula__list">
+    {% for item in ff.items %}
+    <div class="field-formula__item" data-reveal data-reveal-delay="{{ forloop.index0 | times: 80 }}">
+      <span class="field-formula__number" aria-hidden="true">{{ item.number }}</span>
+      <div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>

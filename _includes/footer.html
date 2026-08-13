@@ -1,0 +1,54 @@
+{% assign lang = page.lang | default: site.lang %}
+{% assign nav = site.data.navigation[lang] %}
+{% assign t = site.data.ui[lang] %}
+{% assign privacy_url = "/privacy/" %}
+{% if lang == "en" %}{% assign privacy_url = "/en/privacy/" %}{% endif %}
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__brand">
+      <img src="{{ '/assets/img/lightvolley_white.svg' | relative_url }}" alt="Light Volley" width="150" height="40">
+      <p>{{ t.footer_tagline }}</p>
+    </div>
+
+    <nav class="site-footer__col" aria-label="{{ t.footer_nav_heading }}">
+      <h2>{{ t.footer_nav_heading }}</h2>
+      <ul>
+        {% for item in nav.main %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+
+    <nav class="site-footer__col" aria-label="{{ t.footer_resources_heading }}">
+      <h2>{{ t.footer_resources_heading }}</h2>
+      <ul>
+        {% for item in nav.footer_resources %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+
+    <div class="site-footer__col">
+      <h2>{{ t.footer_contact_heading }}</h2>
+      <ul>
+        <li>
+          <a href="tel:{{ site.data.contacts.lightvolley.phone_link }}">
+            {% include icon.html name="phone" %} {{ site.data.contacts.lightvolley.phone }}
+          </a>
+        </li>
+        <li><a href="{{ nav.cta.url | relative_url }}">{{ t.footer_contact_form }}</a></li>
+      </ul>
+      <ul class="social-links">
+        {% if site.instagram_username %}<li><a href="https://instagram.com/{{ site.instagram_username }}" aria-label="Instagram">{% include icon.html name="instagram" %}</a></li>{% endif %}
+        {% if site.facebook_id %}<li><a href="https://www.facebook.com/profile.php?id={{ site.facebook_id }}" aria-label="Facebook">{% include icon.html name="facebook" %}</a></li>{% endif %}
+        {% if site.youtube_username %}<li><a href="https://www.youtube.com/@{{ site.youtube_username }}" aria-label="YouTube">{% include icon.html name="youtube" %}</a></li>{% endif %}
+        {% if site.github_username %}<li><a href="https://github.com/{{ site.github_username }}" aria-label="GitHub">GitHub</a></li>{% endif %}
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap site-footer__bottom">
+    <p>&copy; {{ site.time | date: '%Y' }} {{ t.footer_copyright_holder }} - {{ t.footer_copyright_license }}</p>
+    <p><a href="{{ privacy_url | relative_url }}">{{ t.footer_privacy }}</a></p>
+  </div>
+</footer>

@@ -1,0 +1,22 @@
+<!-- include.promoter: un elemento di site.data.promoters[lang]. include.show_bio: true nella pagina Storia/Promotori -->
+{% assign lang = page.lang | default: site.lang %}
+{% assign portrait_alt = "Ritratto di" %}
+{% assign social_on = "su" %}
+{% if lang == "en" %}
+  {% assign portrait_alt = "Portrait of" %}
+  {% assign social_on = "on" %}
+{% endif %}
+<article class="promoter-card">
+  <img class="promoter-card__photo" src="{{ include.promoter.image | relative_url }}" alt="{{ portrait_alt }} {{ include.promoter.name }}" loading="lazy" width="200" height="200">
+  <h3 class="promoter-card__name">{{ include.promoter.name }}</h3>
+  <p class="promoter-card__role">{{ include.promoter.role }}</p>
+  <p class="promoter-card__contribution">{{ include.promoter.contribution }}</p>
+  {% if include.show_bio and include.promoter.bio %}<p class="promoter-card__bio">{{ include.promoter.bio }}</p>{% endif %}
+  {% if include.promoter.socials %}
+  <ul class="social-links social-links--muted">
+    {% if include.promoter.socials.linkedin %}<li><a href="https://www.linkedin.com/in/{{ include.promoter.socials.linkedin }}" aria-label="{{ include.promoter.name }} {{ social_on }} LinkedIn">{% include icon.html name="linkedin" %}</a></li>{% endif %}
+    {% if include.promoter.socials.instagram %}<li><a href="https://www.instagram.com/{{ include.promoter.socials.instagram }}" aria-label="{{ include.promoter.name }} {{ social_on }} Instagram">{% include icon.html name="instagram" %}</a></li>{% endif %}
+    {% if include.promoter.socials.facebook %}<li><a href="https://www.facebook.com/{{ include.promoter.socials.facebook }}" aria-label="{{ include.promoter.name }} {{ social_on }} Facebook">{% include icon.html name="facebook" %}</a></li>{% endif %}
+  </ul>
+  {% endif %}
+</article>

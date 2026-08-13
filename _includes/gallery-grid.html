@@ -1,0 +1,28 @@
+<!-- Galleria fotografica, alimentata da _data/gallery.yml[lang] (nessuna foto hardcoded nel template) -->
+{% assign lang = page.lang | default: site.lang %}
+{% assign t = site.data.ui[lang] %}
+{% assign nav = site.data.navigation[lang] %}
+{% assign photos = site.data.gallery[lang] %}
+{% if photos and photos.size > 0 %}
+<div class="gallery-grid">
+  {% for photo in photos %}
+  {% capture photo_caption %}{{ photo.caption }}{% if photo.author %} - {{ photo.author }}{% if photo.published_on %}, {{ photo.published_on }}{% endif %}{% endif %}{% endcapture %}
+  <figure class="gallery-grid__item" data-reveal data-reveal-delay="{{ forloop.index0 | times: 40 }}">
+    <button type="button" class="gallery-grid__trigger" data-expand-img="{{ photo.image | relative_url }}" data-caption="{{ photo_caption | strip | escape }}" aria-label="{{ t.enlarge }} {{ photo.alt }}">
+      <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt }}" loading="lazy">
+    </button>
+    {% if photo.caption %}
+    <figcaption>
+      {{ photo.caption }}
+      {% if photo.author %}<span class="gallery-grid__credit">- {{ photo.author }}{% if photo.published_on %}, {{ photo.published_on }}{% endif %}</span>{% endif %}
+    </figcaption>
+    {% endif %}
+  </figure>
+  {% endfor %}
+</div>
+{% else %}
+<p class="gallery-grid__empty">
+  {{ t.gallery_empty }}
+  <a href="{{ nav.cta.url | relative_url }}">{{ t.gallery_empty_cta }}</a>.
+</p>
+{% endif %}

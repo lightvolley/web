@@ -1,0 +1,122 @@
+---
+layout: default
+---
+{% assign lang = page.lang | default: site.lang %}
+{% assign h = site.data.home[lang] %}
+{% assign promoters = site.data.promoters[lang] %}
+
+<section class="hero">
+  <div class="wrap hero__inner">
+    <h1 class="hero__title hero-anim hero-anim--1">{{ h.hero.title }}</h1>
+    <p class="hero__subtitle hero-anim hero-anim--2">{{ h.hero.subtitle }}</p>
+    <p class="hero__lead hero-anim hero-anim--3">{{ h.hero.lead }}</p>
+    <div class="hero__actions hero-anim hero-anim--4">
+      <a class="btn btn--primary btn--large" href="{{ h.hero.cta_primary.url | relative_url }}">{{ h.hero.cta_primary.label }}</a>
+      <a class="btn btn--outline btn--large" href="{{ h.hero.cta_secondary.url | relative_url }}">{{ h.hero.cta_secondary.label }}</a>
+    </div>
+  </div>
+
+  <svg class="hero-waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <path id="wave-path" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"></path>
+    </defs>
+    <g class="wave1">
+      <use xlink:href="#wave-path" x="50" y="3"></use>
+    </g>
+    <g class="wave2">
+      <use xlink:href="#wave-path" x="50" y="0"></use>
+    </g>
+    <g class="wave3">
+      <use xlink:href="#wave-path" x="50" y="9"></use>
+    </g>
+  </svg>
+</section>
+
+<section class="section" aria-labelledby="what-is-title">
+  <div class="wrap">
+    <h2 id="what-is-title" class="section-title" data-reveal>{{ h.what_is.title }}</h2>
+    <p class="section-intro" data-reveal>{{ h.what_is.intro | markdownify }}</p>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="field-title">
+  <div class="wrap">
+    <h2 id="field-title" class="section-title" data-reveal>{{ h.field.title }}</h2>
+    <p class="section-intro" data-reveal>{{ h.field.intro }}</p>
+    {% include field-formula.html %}
+    <p class="section-cta"><a class="link-more" href="{{ h.field.cta.url | relative_url }}">{{ h.field.cta.label }} {% include icon.html name="arrow-right" %}</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="why-title">
+  <div class="wrap">
+    <h2 id="why-title" class="section-title" data-reveal>{{ h.why.title }}</h2>
+    <ul class="reason-grid">
+      {% for r in h.why.reasons %}
+      <li class="reason-grid__item" data-reveal data-reveal-delay="{{ forloop.index0 | times: 60 }}">
+        <h3>{{ r.title }}</h3>
+        <p>{{ r.text }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 id="how-title" class="section-title" data-reveal>{{ h.how_to_play.title }}</h2>
+    <p class="section-intro" data-reveal>{{ h.how_to_play.intro }}</p>
+    <ul class="check-list">
+      {% for p in h.how_to_play.points %}
+      <li data-reveal data-reveal-delay="{{ forloop.index0 | times: 60 }}">{% include icon.html name="check" %} <span>{{ p }}</span></li>
+      {% endfor %}
+    </ul>
+    <p class="section-cta"><a class="btn btn--secondary" href="{{ h.how_to_play.cta.url | relative_url }}">{{ h.how_to_play.cta.label }}</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="comparison-title">
+  <div class="wrap">
+    <h2 id="comparison-title" class="section-title" data-reveal>{{ h.comparison_teaser.title }}</h2>
+    <p class="section-intro" data-reveal>{{ h.comparison_teaser.intro }}</p>
+    <p class="section-cta"><a class="link-more" href="{{ h.comparison_teaser.cta.url | relative_url }}">{{ h.comparison_teaser.cta.label }} {% include icon.html name="arrow-right" %}</a></p>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="audiences-title">
+  <div class="wrap">
+    <h2 id="audiences-title" class="section-title" data-reveal>{{ h.audiences.title }}</h2>
+    <div class="audience-grid">
+      {% for a in h.audiences.items %}
+      <article class="audience-card" data-reveal data-reveal-delay="{{ forloop.index0 | times: 80 }}">
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.text }}</p>
+        <a class="link-more" href="{{ a.cta.url | relative_url }}">{{ a.cta.label }} {% include icon.html name="arrow-right" %}</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="promoters-title">
+  <div class="wrap">
+    <h2 id="promoters-title" class="section-title" data-reveal>{{ h.promoters_teaser.title }}</h2>
+    <p class="section-intro" data-reveal>{{ h.promoters_teaser.intro }}</p>
+    <div class="promoter-grid">
+      {% for promoter in promoters %}
+      <div data-reveal data-reveal-delay="{{ forloop.index0 | times: 80 }}">{% include promoter-card.html promoter=promoter %}</div>
+      {% endfor %}
+    </div>
+    <p class="section-cta"><a class="link-more" href="{{ h.promoters_teaser.cta.url | relative_url }}">{{ h.promoters_teaser.cta.label }} {% include icon.html name="arrow-right" %}</a></p>
+  </div>
+</section>
+
+<section class="section section--dark contact-cta" aria-labelledby="contact-cta-title">
+  <div class="wrap contact-cta__inner">
+    <h2 id="contact-cta-title">{{ h.contact_cta.title }}</h2>
+    <p>{{ h.contact_cta.text }}</p>
+    <a class="btn btn--primary btn--large" href="tel:{{ site.data.contacts.lightvolley.phone_link }}">
+      {% include icon.html name="phone" %} {{ h.contact_cta.button_label }}
+    </a>
+  </div>
+</section>

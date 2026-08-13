@@ -1,0 +1,75 @@
+# Galleria fotografica del Light Volley realmente praticato, per lingua.
+#
+# Per aggiungere una foto: salvarne una copia ottimizzata (webp) in assets/img/gallery/ e
+# aggiungere una voce in entrambe le lingue - nessuna modifica ai template necessaria.
+#
+# - image: /assets/img/gallery/example.webp
+#   alt: Descrizione accurata di ciò che si vede nella foto
+#   caption: Didascalia opzionale
+#   author: Nome di chi ha scattato/fornito la foto
+#   published_on: Dove la foto è stata pubblicata originariamente (es. Trentino Volley), se pertinente
+#   source_url:
+
+it:
+  - image: /assets/img/gallery/itt-buonarroti-torneo-2025.webp
+    alt: Uno studente schiaccia il pallone a rete durante un torneo di Light Volley nella palestra dell'ITT Buonarroti di Trento
+    caption: Torneo di Light Volley all'ITT Buonarroti di Trento, marzo 2025
+    author:
+    published_on: Trentino Volley
+    source_url: https://app.trentinovolley.it/contents/pallavolo-a-scuola-stamattina-torneo-di-light-volley-per-100-alunni-dell-4cbqxp49zfm
+  - image: /assets/img/gallery/liceo-da-vinci-torneo-2025.webp
+    alt: Studenti del Liceo Da Vinci di Trento giocano a Light Volley in una grande palestra durante un torneo scolastico
+    caption: Torneo di Light Volley al Liceo Da Vinci di Trento, febbraio 2025
+    author:
+    published_on: Trentino Volley
+    source_url: https://app.trentinovolley.it/contents/pallavolo-a-scuola-stamattina-torneo-di-light-volley-per-150-alunni-del-zw2htwyd5de
+  - image: /assets/img/gallery/campo-fiera-san-giuseppe-2025.webp
+    alt: Campo di Light Volley allestito in Piazza Fiera a Trento durante la Fiera di San Giuseppe, con ragazzi che giocano
+    caption: Il campo di Light Volley alla Fiera di San Giuseppe, Trento, marzo 2025
+    author:
+    published_on: Trentino Volley
+    source_url:
+  - image: /assets/img/gallery/pallone-light-volleyball.webp
+    alt: Pallone ufficiale da Light Volleyball, marchio Hengjia, riconosciuto dalla federazione cinese di pallavolo
+    caption: Il pallone ufficiale da Light Volleyball, fotografato a Dalian, in Cina
+    author: Maurizio Napolitano
+    published_on: "napo.medium.com"
+    source_url: https://napo.medium.com/light-volleyball-9f45bc453aa9
+  - image: /assets/img/gallery/liceo-prati-torneo-2025.webp
+    alt: Studenti del Liceo Prati di Trento giocano a Light Volley in palestra durante un torneo scolastico
+    caption: Torneo di Light Volley al Liceo Prati di Trento, aprile 2025
+    author: Francesco
+    published_on: Trentino Volley
+    source_url: https://www.trentinovolley.it/it/news/giovanile-news/56556-pallavolo-a-scuola-stamattina-torneo-di-light-volley-per-150-alunni-del-liceo-prati
+
+en:
+  - image: /assets/img/gallery/itt-buonarroti-torneo-2025.webp
+    alt: A student spikes the ball at the net during a Light Volley tournament in the ITT Buonarroti gym in Trento
+    caption: Light Volley tournament at ITT Buonarroti, Trento, March 2025
+    author:
+    published_on: Trentino Volley
+    source_url: https://app.trentinovolley.it/contents/pallavolo-a-scuola-stamattina-torneo-di-light-volley-per-100-alunni-dell-4cbqxp49zfm
+  - image: /assets/img/gallery/liceo-da-vinci-torneo-2025.webp
+    alt: Students at Liceo Da Vinci in Trento play Light Volley in a large gym during a school tournament
+    caption: Light Volley tournament at Liceo Da Vinci, Trento, February 2025
+    author:
+    published_on: Trentino Volley
+    source_url: https://app.trentinovolley.it/contents/pallavolo-a-scuola-stamattina-torneo-di-light-volley-per-150-alunni-del-zw2htwyd5de
+  - image: /assets/img/gallery/campo-fiera-san-giuseppe-2025.webp
+    alt: A Light Volley court set up in Piazza Fiera, Trento, during the San Giuseppe fair, with kids playing
+    caption: The Light Volley court at the San Giuseppe fair, Trento, March 2025
+    author:
+    published_on: Trentino Volley
+    source_url:
+  - image: /assets/img/gallery/pallone-light-volleyball.webp
+    alt: Official Light Volleyball ball, Hengjia brand, recognised by the Chinese Volleyball Federation
+    caption: The official Light Volleyball ball, photographed in Dalian, China
+    author: Maurizio Napolitano
+    published_on: "napo.medium.com"
+    source_url: https://napo.medium.com/light-volleyball-9f45bc453aa9
+  - image: /assets/img/gallery/liceo-prati-torneo-2025.webp
+    alt: Students at Liceo Prati in Trento play Light Volley in the gym during a school tournament
+    caption: Light Volley tournament at Liceo Prati, Trento, April 2025
+    author: Francesco
+    published_on: Trentino Volley
+    source_url: https://www.trentinovolley.it/it/news/giovanile-news/56556-pallavolo-a-scuola-stamattina-torneo-di-light-volley-per-150-alunni-del-liceo-prati

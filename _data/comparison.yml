@@ -1,0 +1,63 @@
+# Confronto informativo tra Light Volley e pallavolo indoor, per lingua.
+# I valori "light_volley" provengono da _data/rules.csv e dall'SVG del campo (fonti del progetto).
+# I valori "pallavolo" sono i valori standard del regolamento pallavolo indoor (FIVB), riportati
+# solo a titolo informativo per il confronto: non sono dati specifici del progetto Light Volley.
+it:
+  note: >-
+    Il Light Volley nasce dalla pallavolo e ne reinterpreta alcuni elementi: non è un'alternativa in
+    competizione con la pallavolo tradizionale, ma un modo diverso di giocarla.
+  items:
+    - aspect: Giocatori per squadra
+      light_volley: "5"
+      pallavolo: "6"
+    - aspect: Dimensioni campo (a squadra)
+      light_volley: "6 x 6 m"
+      pallavolo: "9 x 9 m"
+    - aspect: Linea di attacco
+      light_volley: "a 2 m dalla rete"
+      pallavolo: "a 3 m dalla rete"
+    - aspect: Altezza rete
+      light_volley: "1,9 m (donne) – 2,1 m (uomini) – 2 m (misto)"
+      pallavolo: "2,24 m (donne) – 2,43 m (uomini)"
+    - aspect: Pallone
+      light_volley: "diametro 25 cm, peso 125 g"
+      pallavolo: "diametro 21 cm, peso maggiore"
+    - aspect: Tocchi per squadra
+      light_volley: "3 (il muro non conta come tocco)"
+      pallavolo: "3 (il muro non conta come tocco)"
+    - aspect: Rotazione
+      light_volley: "ad ogni punto conquistato, senso orario: nessun atleta serve due volte di fila"
+      pallavolo: "solo quando la squadra conquista il servizio"
+    - aspect: Punteggio
+      light_volley: "2 set a 21 punti, eventuale terzo set (spareggio) a 15"
+      pallavolo: "al meglio dei 5 set a 25 punti, quinto set a 15"
+
+en:
+  note: >-
+    Light Volley comes from volleyball and reinterprets some of its elements: it's not an
+    alternative competing with traditional volleyball, but a different way of playing it.
+  items:
+    - aspect: Players per team
+      light_volley: "5"
+      pallavolo: "6"
+    - aspect: Court size (per team)
+      light_volley: "6 x 6 m"
+      pallavolo: "9 x 9 m"
+    - aspect: Attack line
+      light_volley: "2 m from the net"
+      pallavolo: "3 m from the net"
+    - aspect: Net height
+      light_volley: "1.9 m (women) – 2.1 m (men) – 2 m (mixed)"
+      pallavolo: "2.24 m (women) – 2.43 m (men)"
+    - aspect: Ball
+      light_volley: "25 cm diameter, 125 g"
+      pallavolo: "21 cm diameter, heavier"
+    - aspect: Touches per team
+      light_volley: "3 (the block doesn't count as a touch)"
+      pallavolo: "3 (the block doesn't count as a touch)"
+    - aspect: Rotation
+      light_volley: "on every point won, clockwise: no player serves twice in a row"
+      pallavolo: "only when the team wins back the serve"
+    - aspect: Scoring
+      light_volley: "2 sets to 21 points, possible deciding set to 15"
+      pallavolo: "best of 5 sets to 25 points, fifth set to 15"

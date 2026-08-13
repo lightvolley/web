@@ -1,0 +1,22 @@
+<!--
+  Mostra l'SVG del campo da Light Volley (campo_da_gioco_3d.svg - mai rasterizzato).
+  include.expandable = true per il pulsante di apertura a schermo intero (utile su smartphone).
+  include.class = classi aggiuntive facoltative.
+-->
+{% assign lang = page.lang | default: site.lang %}
+{% assign t = site.data.ui[lang] %}
+{% assign field_alt_it = "Schema del campo da Light Volley: 5 giocatori per squadra, rotazione in senso orario ad ogni punto, attacco permesso solo dalla seconda linea, rete ad altezza 1,9-2,1 metri." %}
+{% assign field_alt_en = "Light Volley court diagram: 5 players per team, clockwise rotation on every point, attack allowed only from the back row, net height 1.9-2.1 metres." %}
+<figure class="field-figure{% if include.class %} {{ include.class }}{% endif %}" data-reveal>
+  <div class="field-figure__frame">
+    <img src="{{ '/assets/img/campo_da_gioco_3d.svg' | relative_url }}"
+         alt="{% if lang == 'en' %}{{ field_alt_en }}{% else %}{{ field_alt_it }}{% endif %}"
+         loading="lazy" width="1536" height="1024">
+  </div>
+  {% if include.expandable %}
+  <button type="button" class="field-figure__expand" data-expand-svg="{{ '/assets/img/campo_da_gioco_3d.svg' | relative_url }}" data-caption="{{ include.caption | strip | escape }}">
+    {% include icon.html name="expand" %} {{ t.open_fullscreen }}
+  </button>
+  {% endif %}
+  {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

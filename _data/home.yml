@@ -1,0 +1,205 @@
+# Testi delle sezioni della homepage, per lingua. Modificabile senza toccare HTML/template.
+
+it:
+  hero:
+    title: Light Volley
+    subtitle: Una pallavolo facile da iniziare, divertente da giocare, aperta a tutti.
+    lead: >-
+      Campo più piccolo, rete più bassa, pallone più leggero e cinque giocatori per squadra:
+      bastano pochi minuti per essere già in campo a giocare.
+    cta_primary:
+      label: Scopri come si gioca
+      url: /come-si-gioca/
+    cta_secondary:
+      label: Conosci il Light Volley
+      url: /cos-e-light-volley/
+
+  what_is:
+    title: Cos'è il Light Volley
+    intro: >-
+      Il Light Volley è una **reinterpretazione della pallavolo**: più leggera, più semplice, pensata
+      per far entrare in campo chiunque fin dal primo scambio, anche senza tecnica di base. Nasce
+      dalla pallavolo e ne reinterpreta alcuni elementi: non vuole sostituirla, né identificarsi con
+      essa.
+
+  field:
+    title: "Il campo, il pallone, la rete: cosa cambia"
+    intro: >-
+      Quattro dettagli, un gioco completamente diverso da vivere. Ecco cosa rende il Light Volley
+      così immediato da giocare e così difficile da smettere.
+    cta:
+      label: Vedi il campo in dettaglio
+      url: /il-campo/
+
+  why:
+    title: Perché Light Volley
+    reasons:
+      - title: Semplice da imparare
+        text: Le regole essenziali si spiegano in pochi minuti, e si può giocare da subito.
+      - title: Favorisce continuità e partecipazione
+        text: Pallone più grande e leggero, più tocchi, più occasioni per essere protagonisti del gioco.
+      - title: Adatto anche a chi non pratica abitualmente pallavolo
+        text: Non richiede tecnica di base per iniziare a giocare e divertirsi.
+      - title: Adatto a gruppi eterogenei
+        text: Età e livelli diversi possono giocare nello stesso campo, nella stessa squadra.
+      - title: Semplice da proporre
+        text: Poche regole, attrezzatura essenziale, adattabile agli spazi disponibili.
+      - title: Utilizzabile in contesti diversi
+        text: Scuole e società sportive possono proporlo con format differenti.
+
+  how_to_play:
+    title: Come si gioca
+    intro: >-
+      Come nella pallavolo tradizionale, l'obiettivo è far cadere la palla nel campo avversario, con
+      un massimo di tre tocchi per squadra.
+    points:
+      - Un pallone più leggero e grande, più facile da intercettare ma più difficile da controllare.
+      - Cinque giocatori per squadra, in un campo largo circa la metà di quello da pallavolo.
+      - "Rotazione obbligatoria in senso orario ad ogni punto conquistato: nessuno serve due volte di fila."
+      - L'attacco è permesso solo dalla seconda linea, quella più lontana dalla rete.
+    cta:
+      label: Scopri tutte le regole
+      url: /regole/
+
+  comparison_teaser:
+    title: Light Volley e pallavolo
+    intro: >-
+      Il Light Volley deriva dalla pallavolo e ne reinterpreta alcuni elementi. Ecco un confronto
+      puramente informativo, non una competizione tra le due discipline.
+    cta:
+      label: Vedi il confronto completo
+      url: /light-volley-e-pallavolo/
+
+  audiences:
+    title: A chi può essere proposto
+    items:
+      - title: Scuole
+        text: >-
+          Il Light Volley è stato proposto in diverse scuole del Trentino come attività semplice da
+          introdurre e adatta a classi con livelli eterogenei.
+        cta:
+          label: Scopri il Light Volley a scuola
+          url: /scuole/
+      - title: Associazioni e società sportive
+        text: >-
+          Una modalità diversa di giocare a pallavolo, utile per coinvolgere nuovi partecipanti e
+          proporre un'attività alternativa agli allenamenti tradizionali.
+        cta:
+          label: Chiedi come proporlo
+          url: /contatti/
+
+  promoters_teaser:
+    title: I promotori
+    intro: >-
+      Tre persone hanno portato il Light Volley in Italia, ciascuna con un contributo diverso:
+      scoperta del gioco, materiali dalla Cina e diffusione sul territorio.
+    cta:
+      label: Scopri la storia e i promotori
+      url: /storia/
+
+  contact_cta:
+    title: Vuoi saperne di più sul Light Volley?
+    text: Per informazioni aggiornate su come proporre un'attività, scrivi o chiama Matteo Zingaro.
+    button_label: Contatta Matteo Zingaro
+
+en:
+  hero:
+    title: Light Volley
+    subtitle: A volleyball that's easy to start, fun to play, open to everyone.
+    lead: >-
+      A smaller court, a lower net, a lighter ball and five players per team: it only takes a
+      few minutes to be out there playing.
+    cta_primary:
+      label: See how it's played
+      url: /en/how-to-play/
+    cta_secondary:
+      label: Discover Light Volley
+      url: /en/what-is-light-volley/
+
+  what_is:
+    title: What is Light Volley
+    intro: >-
+      Light Volley is a **reinterpretation of volleyball**: lighter, simpler, designed to get
+      anyone on court from the very first rally, even without any technique. It comes from
+      volleyball and reinterprets some of its elements: it doesn't aim to replace it, or to be
+      confused with it.
+
+  field:
+    title: "The court, the ball, the net: what changes"
+    intro: >-
+      Four details, a completely different game to experience. Here's what makes Light Volley so
+      immediate to play, and so hard to stop.
+    cta:
+      label: See the court in detail
+      url: /en/the-court/
+
+  why:
+    title: Why Light Volley
+    reasons:
+      - title: Easy to learn
+        text: The essential rules can be explained in a few minutes, and you can start playing right away.
+      - title: Keeps everyone involved
+        text: A bigger, lighter ball means more touches, more chances to be part of the action.
+      - title: Works even if you don't play volleyball regularly
+        text: No prior technique is needed to start playing and having fun.
+      - title: Suits mixed groups
+        text: Different ages and skill levels can play together, on the same team.
+      - title: Easy to organise
+        text: Few rules, minimal equipment, adaptable to whatever space you have.
+      - title: Useful in different settings
+        text: Schools and sports clubs can each adapt the format to their needs.
+
+  how_to_play:
+    title: How to play
+    intro: >-
+      As in traditional volleyball, the goal is to land the ball in the opponents' court, with a
+      maximum of three touches per team.
+    points:
+      - A lighter, bigger ball, easier to intercept but harder to control precisely.
+      - Five players per team, on a court about half the size of a volleyball court.
+      - "Mandatory clockwise rotation on every point won: no one serves twice in a row."
+      - Attacking is only allowed from the back row, the one farthest from the net.
+    cta:
+      label: See all the rules
+      url: /en/rules/
+
+  comparison_teaser:
+    title: Light Volley and volleyball
+    intro: >-
+      Light Volley comes from volleyball and reinterprets some of its elements. Here's a purely
+      informative comparison, not a competition between the two.
+    cta:
+      label: See the full comparison
+      url: /en/light-volley-and-volleyball/
+
+  audiences:
+    title: Who it can be proposed to
+    items:
+      - title: Schools
+        text: >-
+          Light Volley has been proposed in several schools in Trentino, as a simple activity to
+          introduce, suited to classes with mixed skill levels.
+        cta:
+          label: Discover Light Volley at school
+          url: /en/schools/
+      - title: Clubs and sports associations
+        text: >-
+          A different way to play volleyball, useful for engaging new participants and offering an
+          alternative to traditional training sessions.
+        cta:
+          label: Ask how to propose it
+          url: /en/contact/
+
+  promoters_teaser:
+    title: The promoters
+    intro: >-
+      Three people brought Light Volley to Italy, each with a different contribution: discovering
+      the game, bringing materials from China, and spreading it across the territory.
+    cta:
+      label: Discover the story and the promoters
+      url: /en/history/
+
+  contact_cta:
+    title: Want to know more about Light Volley?
+    text: For up-to-date information on how to propose an activity, write to or call Matteo Zingaro.
+    button_label: Contact Matteo Zingaro

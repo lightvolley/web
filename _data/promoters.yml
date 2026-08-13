@@ -1,0 +1,81 @@
+# Promotori del Light Volley - presentati tutti allo stesso livello, per lingua.
+# Nessuna gerarchia: stesso "role" per tutti, stesso formato di card.
+# Ordine alfabetico per cognome (nessun ordine di importanza).
+
+it:
+  - name: Lihua Ma
+    short_name: Ma
+    role: Promotore del Light Volley
+    contribution: Materiali e idee portati dalla Cina
+    bio: >-
+      Da oltre 10 anni allenatrice nel settore femminile, con una lunga esperienza da giocatrice
+      a livello internazionale, prima in Cina e poi in Austria.
+    image: /assets/img/promoters/promoter-ma.webp
+    socials:
+      instagram: lihuama
+      facebook: lihua.ma.5
+
+  - name: Maurizio Napolitano
+    short_name: Napolitano
+    role: Promotore del Light Volley
+    contribution: Scoperta del Light Volley e avvio del percorso
+    bio: >-
+      Allenatore nel settore femminile da oltre 30 anni, con esperienza nel settore giovanile e nelle
+      prime squadre, tra cui la Serie A austriaca femminile. Docente federale per i corsi allenatori
+      e per la formazione dei dirigenti.
+    image: /assets/img/promoters/promoter-napolitano.webp
+    socials:
+      linkedin: napolnx
+      instagram: napolnx
+      facebook: naporsocapo
+
+  - name: Matteo Zingaro
+    short_name: Zingaro
+    role: Promotore del Light Volley
+    contribution: Diffusione e attività sul territorio
+    bio: >-
+      Allenatore della Trentino Volley da oltre 20 anni nel settore giovanile maschile, attualmente
+      responsabile del settore reclutamento.
+    image: /assets/img/promoters/promoter-zingaro.webp
+    socials:
+      linkedin: matteo-zingaro-414aaa200
+      facebook: matteo.zingaro.3
+
+en:
+  - name: Lihua Ma
+    short_name: Ma
+    role: Light Volley Promoter
+    contribution: Materials and ideas brought from China
+    bio: >-
+      A coach in women's volleyball for over 10 years, with a long career as an international
+      player, first in China and then in Austria.
+    image: /assets/img/promoters/promoter-ma.webp
+    socials:
+      instagram: lihuama
+      facebook: lihua.ma.5
+
+  - name: Maurizio Napolitano
+    short_name: Napolitano
+    role: Light Volley Promoter
+    contribution: Discovered Light Volley and started the project
+    bio: >-
+      A coach in women's volleyball for over 30 years, with experience in youth teams and first
+      teams, including the Austrian women's top division. Federal instructor for coaching courses
+      and for training club officials.
+    image: /assets/img/promoters/promoter-napolitano.webp
+    socials:
+      linkedin: napolnx
+      instagram: napolnx
+      facebook: naporsocapo
+
+  - name: Matteo Zingaro
+    short_name: Zingaro
+    role: Light Volley Promoter
+    contribution: Spread Light Volley across the region
+    bio: >-
+      A coach at Trentino Volley for over 20 years in the boys' youth sector, currently head of
+      recruitment.
+    image: /assets/img/promoters/promoter-zingaro.webp
+    socials:
+      linkedin: matteo-zingaro-414aaa200
+      facebook: matteo.zingaro.3
