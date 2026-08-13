@@ -30,19 +30,10 @@
 
     <div class="site-footer__col">
       <h2>{{ t.footer_contact_heading }}</h2>
-      <ul>
-        <li>
-          <a href="tel:{{ site.data.contacts.lightvolley.phone_link }}">
-            {% include icon.html name="phone" %} {{ site.data.contacts.lightvolley.phone }}
-          </a>
-        </li>
-        <li><a href="{{ nav.cta.url | relative_url }}">{{ t.footer_contact_form }}</a></li>
-      </ul>
       <ul class="social-links">
         {% if site.instagram_username %}<li><a href="https://instagram.com/{{ site.instagram_username }}" aria-label="Instagram">{% include icon.html name="instagram" %}</a></li>{% endif %}
         {% if site.facebook_id %}<li><a href="https://www.facebook.com/profile.php?id={{ site.facebook_id }}" aria-label="Facebook">{% include icon.html name="facebook" %}</a></li>{% endif %}
         {% if site.youtube_username %}<li><a href="https://www.youtube.com/@{{ site.youtube_username }}" aria-label="YouTube">{% include icon.html name="youtube" %}</a></li>{% endif %}
-        {% if site.github_username %}<li><a href="https://github.com/{{ site.github_username }}" aria-label="GitHub">GitHub</a></li>{% endif %}
       </ul>
     </div>
   </div>

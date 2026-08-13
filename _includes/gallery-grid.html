@@ -1,7 +1,6 @@
 <!-- Galleria fotografica, alimentata da _data/gallery.yml[lang] (nessuna foto hardcoded nel template) -->
 {% assign lang = page.lang | default: site.lang %}
 {% assign t = site.data.ui[lang] %}
-{% assign nav = site.data.navigation[lang] %}
 {% assign photos = site.data.gallery[lang] %}
 {% if photos and photos.size > 0 %}
 <div class="gallery-grid">
@@ -23,6 +22,5 @@
 {% else %}
 <p class="gallery-grid__empty">
   {{ t.gallery_empty }}
-  <a href="{{ nav.cta.url | relative_url }}">{{ t.gallery_empty_cta }}</a>.
 </p>
 {% endif %}

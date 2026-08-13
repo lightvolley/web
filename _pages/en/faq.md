@@ -31,12 +31,12 @@ lang_alt_url: /faq/
     <summary>Where is Light Volley played?</summary>
     <p>Light Volley has been proposed in several schools across Trentino.
       The site doesn't keep an up-to-date list of where it's played: for current information,
-      <a href="/en/contact/">contact Matteo Zingaro</a>.</p>
+      contact Matteo Zingaro.</p>
   </details>
   <details class="rules-list__item">
     <summary>How can I propose Light Volley at school or in a club?</summary>
     <p>Contact Matteo Zingaro: he can give you up-to-date information on how to organise an
-      activity. <a href="/en/contact/">Go to contacts</a>.</p>
+      activity.</p>
   </details>
 </div>
 

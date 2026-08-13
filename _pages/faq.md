@@ -31,12 +31,12 @@ lang_alt_url: /en/faq/
     <summary>Dove si gioca a Light Volley?</summary>
     <p>Il Light Volley è stato proposto in diverse scuole del territorio trentino.
       Il sito non mantiene un elenco aggiornato dei luoghi in cui si gioca: per informazioni
-      aggiornate, <a href="/contatti/">contatta Matteo Zingaro</a>.</p>
+      aggiornate, contatta Matteo Zingaro.</p>
   </details>
   <details class="rules-list__item">
     <summary>Come posso proporre il Light Volley a scuola o in società?</summary>
     <p>Contatta Matteo Zingaro: potrà darti le informazioni aggiornate su come organizzare
-      un'attività. <a href="/contatti/">Vai ai contatti</a>.</p>
+      un'attività.</p>
   </details>
 </div>
 
