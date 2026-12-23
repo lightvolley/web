@@ -15,17 +15,12 @@ proporre a gruppi eterogenei per età e livello.
 
 ## Cosa cambia rispetto alla pallavolo
 
-- **Pallone più leggero e grande** - diametro 25 cm, peso 125 g: più facile da intercettare, più
-  difficile da controllare con precisione.
-- **Cinque giocatori per squadra**, in un campo largo circa la metà di quello da pallavolo (6 x 6
-  metri per squadra).
-- **Rete più bassa** - da 1,9 a 2,1 metri a seconda della formazione, per permettere a chiunque di
-  attaccare.
-- **Rotazione obbligatoria ad ogni punto conquistato**, in senso orario: nessun giocatore serve due
-  volte di seguito.
+- **Pallone** più grande e leggero (25 cm, 125 g).
+- **5 giocatori** in un campo 6 x 6 metri per squadra.
+- **Rete** più bassa (1,9–2,1 m).
+- **Rotazione** in senso orario a ogni punto conquistato.
 
-Per il resto, il Light Volley segue le stesse regole di base della pallavolo: l'obiettivo è far
-cadere la palla nel campo avversario, con un massimo di tre tocchi per squadra.
+Per il resto valgono le regole di base della pallavolo. [Come si gioca, nel dettaglio](/come-si-gioca/)
 
 Ma il modo migliore per capirlo è vederlo giocare.
 
@@ -44,10 +39,7 @@ stesso il rischio di infortuni tipico degli attacchi più potenti.
 
 ## Le origini
 
-Il Light Volley nasce in Cina negli anni '80. Il gioco è cresciuto molto negli ultimi anni, anche
-grazie alla nascita della [World Light Volleyball League](https://www.wlvl.org/) nel 2020.
-
-Grazie all'impegno di Lihua Ma, Maurizio Napolitano e Matteo Zingaro, il Light Volley è arrivato in
-Italia, a partire dal Trentino.
+Il Light Volley nasce in Cina negli anni '80 ed è arrivato in Italia, a partire dal Trentino,
+grazie a Lihua Ma, Maurizio Napolitano e Matteo Zingaro.
 
 [Leggi la storia completa e i promotori](/storia/)

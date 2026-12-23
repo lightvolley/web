@@ -7,10 +7,8 @@ lang_alt_url: /en/faq/
 <div class="rules-list">
   <details class="rules-list__item" open>
     <summary>Il Light Volley è la stessa cosa della pallavolo?</summary>
-    <p>No. Il Light Volley è una reinterpretazione della pallavolo: deriva da essa e ne
-      reinterpreta alcuni elementi (pallone, campo, rete, numero di giocatori), ma non vuole
-      sostituirla né identificarsi con essa. <a href="/light-volley-e-pallavolo/">Vedi il confronto
-      completo</a>.</p>
+    <p>No: è una reinterpretazione della pallavolo, con pallone, campo, rete e numero di
+      giocatori diversi. <a href="/light-volley-e-pallavolo/">Vedi il confronto completo</a>.</p>
   </details>
   <details class="rules-list__item">
     <summary>Serve avere esperienza di pallavolo per giocare?</summary>
@@ -29,14 +27,12 @@ lang_alt_url: /en/faq/
   </details>
   <details class="rules-list__item">
     <summary>Dove si gioca a Light Volley?</summary>
-    <p>Il Light Volley è stato proposto in diverse scuole del territorio trentino.
-      Il sito non mantiene un elenco aggiornato dei luoghi in cui si gioca: per informazioni
-      aggiornate, contatta Matteo Zingaro.</p>
+    <p>È stato proposto in diverse <a href="/scuole/">scuole trentine</a>; per i luoghi attuali,
+      contatta Matteo Zingaro.</p>
   </details>
   <details class="rules-list__item">
     <summary>Come posso proporre il Light Volley a scuola o in società?</summary>
-    <p>Contatta Matteo Zingaro: potrà darti le informazioni aggiornate su come organizzare
-      un'attività.</p>
+    <p>Contatta direttamente Matteo Zingaro per organizzare un'attività.</p>
   </details>
 </div>
 

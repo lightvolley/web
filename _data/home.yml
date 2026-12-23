@@ -17,10 +17,8 @@ it:
   what_is:
     title: Cos'è il Light Volley
     intro: >-
-      Il Light Volley è una **reinterpretazione della pallavolo**: più leggera, più semplice, pensata
-      per far entrare in campo chiunque fin dal primo scambio, anche senza tecnica di base. Nasce
-      dalla pallavolo e ne reinterpreta alcuni elementi: non vuole sostituirla, né identificarsi con
-      essa.
+      Il Light Volley è una **reinterpretazione della pallavolo**: più leggera e semplice, pensata
+      per far entrare in campo chiunque fin dal primo scambio.
 
   field:
     title: "Il campo, il pallone, la rete: cosa cambia"
@@ -35,28 +33,27 @@ it:
     title: Perché Light Volley
     reasons:
       - title: Semplice da imparare
-        text: Le regole essenziali si spiegano in pochi minuti, e si può giocare da subito.
+        text: Le regole essenziali si spiegano in pochi minuti.
       - title: Favorisce continuità e partecipazione
-        text: Pallone più grande e leggero, più tocchi, più occasioni per essere protagonisti del gioco.
+        text: Più tocchi, più occasioni per essere protagonisti del gioco.
       - title: Adatto anche a chi non pratica abitualmente pallavolo
-        text: Non richiede tecnica di base per iniziare a giocare e divertirsi.
+        text: Si inizia senza tecnica di base, fin dal primo scambio.
       - title: Adatto a gruppi eterogenei
-        text: Età e livelli diversi possono giocare nello stesso campo, nella stessa squadra.
+        text: Età e livelli diversi nella stessa squadra.
       - title: Semplice da proporre
-        text: Poche regole, attrezzatura essenziale, adattabile agli spazi disponibili.
+        text: Attrezzatura essenziale, adattabile agli spazi disponibili.
       - title: Utilizzabile in contesti diversi
-        text: Scuole e società sportive possono proporlo con format differenti.
+        text: Scuole e società sportive, con format differenti.
 
   how_to_play:
     title: Come si gioca
     intro: >-
-      Come nella pallavolo tradizionale, l'obiettivo è far cadere la palla nel campo avversario, con
-      un massimo di tre tocchi per squadra.
+      Obiettivo: far cadere la palla nel campo avversario, massimo tre tocchi per squadra.
     points:
-      - Un pallone più leggero e grande, più facile da intercettare ma più difficile da controllare.
-      - Cinque giocatori per squadra, in un campo largo circa la metà di quello da pallavolo.
-      - "Rotazione obbligatoria in senso orario ad ogni punto conquistato: nessuno serve due volte di fila."
-      - L'attacco è permesso solo dalla seconda linea, quella più lontana dalla rete.
+      - Pallone più grande e leggero (25 cm, 125 g).
+      - Cinque giocatori per squadra, campo 6 x 6 metri.
+      - "Rotazione in senso orario a ogni punto: nessuno serve due volte di fila."
+      - Attacco solo dalla seconda linea.
     cta:
       label: Scopri tutte le regole
       url: /regole/
@@ -64,8 +61,7 @@ it:
   comparison_teaser:
     title: Light Volley e pallavolo
     intro: >-
-      Il Light Volley deriva dalla pallavolo e ne reinterpreta alcuni elementi. Ecco un confronto
-      puramente informativo, non una competizione tra le due discipline.
+      Un confronto puramente informativo tra Light Volley e pallavolo tradizionale.
     cta:
       label: Vedi il confronto completo
       url: /light-volley-e-pallavolo/
@@ -75,8 +71,7 @@ it:
     items:
       - title: Scuole
         text: >-
-          Il Light Volley è stato proposto in diverse scuole del Trentino come attività semplice da
-          introdurre e adatta a classi con livelli eterogenei.
+          Già proposto in diverse scuole del Trentino, anche con classi eterogenee.
         cta:
           label: Scopri il Light Volley a scuola
           url: /scuole/
@@ -116,10 +111,8 @@ en:
   what_is:
     title: What is Light Volley
     intro: >-
-      Light Volley is a **reinterpretation of volleyball**: lighter, simpler, designed to get
-      anyone on court from the very first rally, even without any technique. It comes from
-      volleyball and reinterprets some of its elements: it doesn't aim to replace it, or to be
-      confused with it.
+      Light Volley is a **reinterpretation of volleyball**: lighter and simpler, designed to get
+      anyone on court from the very first rally.
 
   field:
     title: "The court, the ball, the net: what changes"
@@ -134,28 +127,27 @@ en:
     title: Why Light Volley
     reasons:
       - title: Easy to learn
-        text: The essential rules can be explained in a few minutes, and you can start playing right away.
+        text: The essential rules can be explained in a few minutes.
       - title: Keeps everyone involved
-        text: A bigger, lighter ball means more touches, more chances to be part of the action.
+        text: More touches, more chances to be part of the action.
       - title: Works even if you don't play volleyball regularly
-        text: No prior technique is needed to start playing and having fun.
+        text: Start without prior technique, from the first rally.
       - title: Suits mixed groups
-        text: Different ages and skill levels can play together, on the same team.
+        text: Different ages and levels on the same team.
       - title: Easy to organise
-        text: Few rules, minimal equipment, adaptable to whatever space you have.
+        text: Minimal equipment, adaptable to the space available.
       - title: Useful in different settings
-        text: Schools and sports clubs can each adapt the format to their needs.
+        text: Schools and sports clubs, with different formats.
 
   how_to_play:
     title: How to play
     intro: >-
-      As in traditional volleyball, the goal is to land the ball in the opponents' court, with a
-      maximum of three touches per team.
+      The goal: land the ball in the opponents' court, maximum three touches per team.
     points:
-      - A lighter, bigger ball, easier to intercept but harder to control precisely.
-      - Five players per team, on a court about half the size of a volleyball court.
-      - "Mandatory clockwise rotation on every point won: no one serves twice in a row."
-      - Attacking is only allowed from the back row, the one farthest from the net.
+      - A bigger, lighter ball (25 cm, 125 g).
+      - Five players per team, on a 6 x 6 metre court.
+      - "Clockwise rotation on every point: no one serves twice in a row."
+      - Attacking only from the back row.
     cta:
       label: See all the rules
       url: /en/rules/
@@ -163,8 +155,7 @@ en:
   comparison_teaser:
     title: Light Volley and volleyball
     intro: >-
-      Light Volley comes from volleyball and reinterprets some of its elements. Here's a purely
-      informative comparison, not a competition between the two.
+      A purely informative comparison between Light Volley and traditional volleyball.
     cta:
       label: See the full comparison
       url: /en/light-volley-and-volleyball/
@@ -174,8 +165,7 @@ en:
     items:
       - title: Schools
         text: >-
-          Light Volley has been proposed in several schools in Trentino, as a simple activity to
-          introduce, suited to classes with mixed skill levels.
+          Already proposed in several schools in Trentino, including mixed-level classes.
         cta:
           label: Discover Light Volley at school
           url: /en/schools/

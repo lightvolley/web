@@ -15,13 +15,11 @@ introdurre e adatta a classi con livelli di esperienza molto diversi tra loro.
 
 ## Perché funziona in un contesto scolastico
 
-- **Non richiede tecnica di base**: si può iniziare a giocare fin dalla prima lezione.
-- **Il pallone più leggero e grande** aumenta il numero di tocchi e riduce la frustrazione di chi
-  è alle prime armi.
-- **La rete più bassa** permette a studentesse e studenti di qualsiasi statura di attaccare.
-- **L'attacco solo dalla seconda linea** riduce il rischio di infortuni da contatto sotto rete.
-- **La rotazione obbligatoria ad ogni punto** fa sì che tutta la classe partecipi attivamente al
-  gioco, senza restare a lungo in un solo ruolo.
+- **Si gioca dalla prima lezione**, senza tecnica di base.
+- **Tanti tocchi per tutti**: meno frustrazione per chi è alle prime armi.
+- **Tutti possono attaccare**, di qualsiasi statura.
+- **Contatto sotto rete più sicuro**, con l'attacco dalla seconda linea.
+- **Tutta la classe partecipa**, senza restare a lungo in un solo ruolo.
 
 ## Proporre un'attività
 

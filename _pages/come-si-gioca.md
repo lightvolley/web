@@ -10,10 +10,9 @@ tocco).
 
 ## Le caratteristiche principali
 
-**Il pallone.** Ha un diametro di 25 cm e un peso di 125 grammi: più grande e più leggero di quello
-ufficiale da pallavolo. Il risultato è un pallone più facile da intercettare, ma più difficile da
-controllare con precisione - così anche chi non ha appreso le tecniche di base della pallavolo può
-giocare fin da subito, con molti tocchi e molto divertimento. [Scopri di più sulla palla](/la-palla/).
+**Il pallone.** Diametro 25 cm, peso 125 grammi: più grande e più leggero di quello ufficiale da
+pallavolo. Si intercetta facilmente, ma richiede un tocco diverso per controllarlo: così anche chi
+non ha tecnica di base gioca fin da subito, con molti tocchi. [Scopri di più sulla palla](/la-palla/).
 
 **Il campo.** Più piccolo di un campo da pallavolo: ogni squadra gioca in 6 x 6 metri, per un totale
 di 5 giocatori. A 2 metri dalla rete è disegnata una linea che divide il campo in due zone: la zona

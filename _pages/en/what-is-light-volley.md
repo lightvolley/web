@@ -15,15 +15,12 @@ propose to mixed-age, mixed-level groups.
 
 ## What changes compared to volleyball
 
-- **A lighter, bigger ball** - 25 cm diameter, 125 g: easier to intercept, harder to control
-  precisely.
-- **Five players per team**, on a court about half the size of a volleyball court (6 x 6 metres
-  per team).
-- **A lower net** - from 1.9 to 2.1 metres depending on the line-up, so that anyone can attack.
-- **Mandatory rotation on every point won**, clockwise: no player serves twice in a row.
+- **Ball**: bigger and lighter (25 cm, 125 g).
+- **5 players** on a 6 x 6 metre court per team.
+- **Net**: lower (1.9–2.1 m).
+- **Rotation**: clockwise on every point won.
 
-Beyond that, Light Volley follows the same basic rules as volleyball: the goal is to land the ball
-in the opponents' court, with a maximum of three touches per team.
+Beyond that, the basic rules of volleyball apply. [How to play, in detail](/en/how-to-play/)
 
 But the best way to understand it is to watch it being played.
 
@@ -41,10 +38,7 @@ powerful attacks.
 
 ## The origins
 
-Light Volley originated in China in the 1980s. The sport has grown a lot in recent years, helped
-by the founding of the [World Light Volleyball League](https://www.wlvl.org/) in 2020.
-
-Thanks to the efforts of Lihua Ma, Maurizio Napolitano and Matteo Zingaro, Light Volley arrived in
-Italy, starting in Trentino.
+Light Volley originated in China in the 1980s and arrived in Italy, starting in Trentino, thanks
+to Lihua Ma, Maurizio Napolitano and Matteo Zingaro.
 
 [Read the full story and meet the promoters](/en/history/)

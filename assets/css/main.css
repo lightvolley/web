@@ -417,11 +417,11 @@ a { text-decoration: none; }
   background: var(--color-white);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  padding: clamp(0.75rem, 3vw, 2rem);
+  padding: clamp(0.5rem, 1.5vw, 1rem);
   box-shadow: var(--shadow-sm);
   overflow-x: auto;
 }
-.field-figure__frame img { margin-inline: auto; }
+.field-figure__frame img { margin-inline: auto; width: 100%; }
 .field-figure__expand {
   display: inline-flex;
   align-items: center;
@@ -483,7 +483,7 @@ a { text-decoration: none; }
    Immagine a piena larghezza sopra, elenco delle 4 caratteristiche sotto in una
    griglia (2 colonne da tablet in su) invece di un'unica lista verticale lunga. */
 .field-formula { margin: 2.25rem 0; }
-.field-formula__media { max-width: 900px; margin: 0 auto 2rem; }
+.field-formula__media { max-width: 1100px; margin: 0 auto 2rem; }
 .field-formula__list {
   display: grid;
   gap: 1.75rem 2.5rem;
@@ -730,6 +730,7 @@ a { text-decoration: none; }
 .site-footer { background: var(--color-navy); color: rgba(255,255,255,0.85); }
 .site-footer__grid {
   display: grid;
+  align-items: start;
   gap: 2.5rem;
   grid-template-columns: 1fr;
   padding: 3.5rem 0 2.5rem;
@@ -750,6 +751,10 @@ a { text-decoration: none; }
 }
 .site-footer__bottom a { color: rgba(255,255,255,0.75); }
 
-@media (min-width: 700px) {
+@media (min-width: 560px) and (max-width: 899px) {
+  .site-footer__grid { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 900px) {
   .site-footer__grid { grid-template-columns: 1.3fr repeat(3, 1fr); }
 }
+.site-footer__col ul.social-links { display: flex; flex-direction: row; gap: 0.6rem; justify-content: flex-start; }

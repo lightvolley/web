@@ -5,12 +5,8 @@ description: >-
 lang_alt_url: /en/light-volley-and-volleyball/
 ---
 
-Il Light Volley **deriva dalla pallavolo** e ne **reinterpreta alcuni elementi**. Non è
-un'alternativa in competizione con la pallavolo tradizionale, ma un modo diverso - più semplice e
-accessibile - di giocarla.
-
-Questo confronto è puramente informativo: non vuole stabilire quale disciplina sia "migliore", ma
-aiutare chi già conosce la pallavolo a capire subito cosa cambia.
+Questo confronto è puramente informativo: non stabilisce quale disciplina sia "migliore", ma
+aiuta chi già conosce la pallavolo a capire subito cosa cambia.
 
 {% include comparison-table.html %}
 

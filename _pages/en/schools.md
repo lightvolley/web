@@ -15,13 +15,11 @@ introduce, suited to classes with very different experience levels.
 
 ## Why it works in a school setting
 
-- **No prior technique needed**: you can start playing from the very first lesson.
-- **The lighter, bigger ball** increases the number of touches and reduces the frustration of
-  beginners.
-- **The lower net** lets students of any height attack.
-- **Attacking only from the back row** reduces the risk of injury from contact near the net.
-- **Mandatory rotation on every point** means the whole class actively takes part in the game,
-  without staying in one role for too long.
+- **Playing from the first lesson**, with no prior technique.
+- **Plenty of touches for everyone**: less frustration for beginners.
+- **Everyone can attack**, whatever their height.
+- **Safer contact at the net**, attacking from the back row.
+- **The whole class takes part**, without staying in one role for long.
 
 ## Propose an activity
 

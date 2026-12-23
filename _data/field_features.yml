@@ -1,5 +1,5 @@
 # Le 4 caratteristiche mostrate accanto allo schema del campo (campo_da_gioco_3d.svg), per lingua.
-# Testo storico del sito (italiano), mantenuto integralmente; inglese è una traduzione fedele.
+# Testi brevi accanto allo schema; il racconto completo sta in come-si-gioca / how-to-play.
 it:
   title: Come il Light Volley unisce le persone
   intro: La formula con cui il Light Volley permette di unire fra loro le persone è raccontata qui, accanto allo schema del campo.
@@ -7,35 +7,23 @@ it:
     - number: 1
       title: Il pallone
       text: >-
-        Ha una dimensione di gran lunga superiore al pallone da pallavolo (diametro di 25 cm) e un
-        peso molto inferiore (125 g): il risultato è che diventa più facile intercettare la palla ma
-        più difficile controllarla, permettendo così a chiunque di giocare anche se non ha appreso le
-        tecniche di base della pallavolo, con un'elevata quantità di tocchi e quindi di divertimento.
+        Diametro 25 cm, peso 125 g: più facile da intercettare, più difficile da controllare. È la
+        chiave del gioco: tanti tocchi, nessun timore.
     - number: 2
       title: La rete
       text: >-
-        L'altezza massima è di 2,1 m (per gli uomini), quella minima di 1,9 m (per le donne); nel
-        misto si usa un'altezza di 2 m. Un'altezza pensata per permettere a qualsiasi persona, di
+        Da 1,9 m (donne) a 2,1 m (uomini), 2 m nel misto: un'altezza che permette a chiunque, di
         qualsiasi statura, di attaccare.
     - number: 3
       title: Il campo da gioco
       text: >-
-        Si presenta più piccolo di quello del campo da volley (ogni squadra ha un campo 6x6) che
-        ospita 5 persone. Dimensioni che appaiono piccole ma che, allo stesso tempo, creano
-        aggregazione, collaborazione, rispetto degli spazi e rendono più difficile fare punti. A 2
-        metri dalla rete è presente una linea di attacco che divide il campo in due zone: la zona di
-        attacco e la zona di difesa. Contrariamente a quello che si può pensare, la zona da cui è
-        permesso l'attacco è quella più distante dalla rete: la conseguenza è che l'attacco diventa
-        meno potente e si riduce la possibilità di infortunio nel pestare i piedi dell'avversario.
+        Campo 6x6 per squadra, con linea di attacco a 2 m dalla rete: si attacca solo dalla seconda
+        linea, così l'attacco è meno potente e il contatto sotto rete più sicuro.
     - number: 4
       title: Numero di atleti
       text: >-
-        In campo giocano 5 persone ma, nel caso di un numero maggiore, ad ogni conquista di punto può
-        entrare una persona esterna a rotazione. È prevista e fortemente consigliata la formula delle
-        squadre miste (deve essere garantita la presenza di almeno due donne). Sempre per favorire il
-        gioco e permettere a tutti di giocare, ad ogni punto conquistato la squadra effettua una
-        rotazione della formazione in senso orario (nessuno effettua due servizi consecutivi). Si
-        giocano due set al 21, più l'eventuale set di spareggio al 15.
+        Cinque in campo, con ingresso a rotazione se si è di più; misto consigliato, con almeno due
+        donne. Rotazione in senso orario a ogni punto: nessuno serve due volte di fila.
 
 en:
   title: How Light Volley brings people together
@@ -44,30 +32,20 @@ en:
     - number: 1
       title: The ball
       text: >-
-        It is far bigger than a volleyball (25 cm in diameter) and much lighter (125 g): the result
-        is a ball that's easier to intercept but harder to control precisely, letting anyone play
-        even without having learned the basic techniques of volleyball, with plenty of touches and
-        plenty of fun.
+        25 cm in diameter, 125 g: easier to intercept, harder to control. That's the key to the
+        game: plenty of touches, no fear.
     - number: 2
       title: The net
       text: >-
-        The maximum height is 2.1 m (for men), the minimum is 1.9 m (for women); mixed play uses a
-        height of 2 m. A height designed to let anyone, of any height, attack.
+        From 1.9 m (women) to 2.1 m (men), 2 m in mixed play: a height that lets anyone, of any
+        height, attack.
     - number: 3
       title: The court
       text: >-
-        It's smaller than a volleyball court (each team has a 6x6 court) hosting 5 people.
-        Dimensions that look small but that, at the same time, build togetherness, cooperation,
-        respect for space, and make it harder to score. Two metres from the net there's an attack
-        line dividing the court into two zones: the attack zone and the defence zone. Contrary to
-        what you might expect, the zone from which attacking is allowed is the one farthest from
-        the net: the result is that the attack is less powerful, reducing the risk of injury from
-        stepping on an opponent's feet.
+        A 6x6 court per team, with an attack line 2 m from the net: attacking is only allowed from
+        the back row, so attacks are less powerful and contact at the net is safer.
     - number: 4
       title: Number of athletes
       text: >-
-        Five people play on court, but if more are present, an outside player can rotate in every
-        time a point is won. The mixed-team format is expected and strongly recommended (at least
-        two women must be present). Again to keep the game flowing and let everyone play, the team
-        rotates clockwise on every point won (no one serves twice in a row). Two sets are played to
-        21, plus a possible deciding set to 15.
+        Five on court, with players rotating in if there are more; mixed teams recommended, with at
+        least two women. Clockwise rotation on every point: no one serves twice in a row.

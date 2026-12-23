@@ -9,10 +9,9 @@ with a maximum of **three touches per team** (a block touch doesn't count as a t
 
 ## The main features
 
-**The ball.** It has a diameter of 25 cm and weighs 125 grams: bigger and lighter than an official
-volleyball. The result is a ball that's easier to intercept, but harder to control precisely - so
-even people who haven't learned the basic techniques of volleyball can play right away, with lots
-of touches and lots of fun. [Learn more about the ball](/en/the-ball/).
+**The ball.** 25 cm in diameter, 125 grams: bigger and lighter than an official volleyball. It's
+easy to intercept, but takes a different touch to control: so even players without basic technique
+play right away, with plenty of touches. [Learn more about the ball](/en/the-ball/).
 
 **The court.** Smaller than a volleyball court: each team plays in 6 x 6 metres, for a total of 5
 players. A line drawn 2 metres from the net divides the court into two zones: the attack zone

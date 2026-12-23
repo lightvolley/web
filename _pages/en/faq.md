@@ -7,10 +7,8 @@ lang_alt_url: /faq/
 <div class="rules-list">
   <details class="rules-list__item" open>
     <summary>Is Light Volley the same thing as volleyball?</summary>
-    <p>No. Light Volley is a reinterpretation of volleyball: it derives from it and reinterprets
-      some of its elements (ball, court, net, number of players), but it doesn't aim to replace
-      it or to be confused with it. <a href="/en/light-volley-and-volleyball/">See the full
-      comparison</a>.</p>
+    <p>No: it's a reinterpretation of volleyball, with a different ball, court, net and number
+      of players. <a href="/en/light-volley-and-volleyball/">See the full comparison</a>.</p>
   </details>
   <details class="rules-list__item">
     <summary>Do you need volleyball experience to play?</summary>
@@ -29,14 +27,12 @@ lang_alt_url: /faq/
   </details>
   <details class="rules-list__item">
     <summary>Where is Light Volley played?</summary>
-    <p>Light Volley has been proposed in several schools across Trentino.
-      The site doesn't keep an up-to-date list of where it's played: for current information,
-      contact Matteo Zingaro.</p>
+    <p>It has been proposed in several <a href="/en/schools/">schools in Trentino</a>; for current
+      venues, contact Matteo Zingaro.</p>
   </details>
   <details class="rules-list__item">
     <summary>How can I propose Light Volley at school or in a club?</summary>
-    <p>Contact Matteo Zingaro: he can give you up-to-date information on how to organise an
-      activity.</p>
+    <p>Contact Matteo Zingaro directly to organise an activity.</p>
   </details>
 </div>
 

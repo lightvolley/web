@@ -6,12 +6,8 @@ description: >-
 lang_alt_url: /light-volley-e-pallavolo/
 ---
 
-Light Volley **comes from volleyball** and **reinterprets some of its elements**. It is not an
-alternative competing with traditional volleyball, but a different - simpler and more accessible -
-way of playing it.
-
-This comparison is purely informative: it doesn't aim to establish which sport is "better", but to
-help people who already know volleyball quickly understand what changes.
+This comparison is purely informative: it doesn't establish which sport is "better", but helps
+people who already know volleyball quickly understand what changes.
 
 {% include comparison-table.html %}
 
